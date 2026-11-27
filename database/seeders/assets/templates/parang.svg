@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Parang</title>
+  <desc>Template mewarnai pola diagonal terinspirasi Parang (original).</desc>
+  <g id="regions" stroke="#4B2E1F" stroke-width="2" stroke-linejoin="round">
+    <defs><clipPath id="canvas"><rect x="0" y="0" width="600" height="600"/></clipPath></defs>
+    <rect id="region-1" x="0" y="0" width="600" height="600" fill="#FFFFFF"/>
+    <g clip-path="url(#canvas)">
+      <polygon id="region-2" points="-85.7,0 0.0,0 -600.0,600 -685.7,600" fill="#FFFFFF"/>
+      <polygon id="region-3" points="0.0,0 85.7,0 -514.3,600 -600.0,600" fill="#FFFFFF"/>
+      <polygon id="region-4" points="85.7,0 171.4,0 -428.6,600 -514.3,600" fill="#FFFFFF"/>
+      <polygon id="region-5" points="171.4,0 257.1,0 -342.9,600 -428.6,600" fill="#FFFFFF"/>
+      <polygon id="region-6" points="257.1,0 342.9,0 -257.1,600 -342.9,600" fill="#FFFFFF"/>
+      <polygon id="region-7" points="342.9,0 428.6,0 -171.4,600 -257.1,600" fill="#FFFFFF"/>
+      <polygon id="region-8" points="428.6,0 514.3,0 -85.7,600 -171.4,600" fill="#FFFFFF"/>
+      <polygon id="region-9" points="514.3,0 600.0,0 -0.0,600 -85.7,600" fill="#FFFFFF"/>
+      <polygon id="region-10" points="600.0,0 685.7,0 85.7,600 0.0,600" fill="#FFFFFF"/>
+      <polygon id="region-11" points="685.7,0 771.4,0 171.4,600 85.7,600" fill="#FFFFFF"/>
+      <polygon id="region-12" points="771.4,0 857.1,0 257.1,600 171.4,600" fill="#FFFFFF"/>
+      <polygon id="region-13" points="857.1,0 942.9,0 342.9,600 257.1,600" fill="#FFFFFF"/>
+      <polygon id="region-14" points="942.9,0 1028.6,0 428.6,600 342.9,600" fill="#FFFFFF"/>
+      <polygon id="region-15" points="1028.6,0 1114.3,0 514.3,600 428.6,600" fill="#FFFFFF"/>
+      <polygon id="region-16" points="1114.3,0 1200.0,0 600.0,600 514.3,600" fill="#FFFFFF"/>
+      <polygon id="region-17" points="1200.0,0 1285.7,0 685.7,600 600.0,600" fill="#FFFFFF"/>
+      <ellipse id="region-18" cx="7.9" cy="35.0" rx="16" ry="26" transform="rotate(45 7.9 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-19" cx="93.6" cy="35.0" rx="16" ry="26" transform="rotate(45 93.6 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-20" cx="23.6" cy="105.0" rx="16" ry="26" transform="rotate(45 23.6 105.0)" fill="#FFFFFF"/>
+      <ellipse id="region-21" cx="179.3" cy="35.0" rx="16" ry="26" transform="rotate(45 179.3 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-22" cx="109.3" cy="105.0" rx="16" ry="26" transform="rotate(45 109.3 105.0)" fill="#FFFFFF"/>
+      <ellipse id="region-23" cx="39.3" cy="175.0" rx="16" ry="26" transform="rotate(45 39.3 175.0)" fill="#FFFFFF"/>
+      <ellipse id="region-24" cx="265.0" cy="35.0" rx="16" ry="26" transform="rotate(45 265.0 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-25" cx="195.0" cy="105.0" rx="16" ry="26" transform="rotate(45 195.0 105.0)" fill="#FFFFFF"/>
+      <ellipse id="region-26" cx="125.0" cy="175.0" rx="16" ry="26" transform="rotate(45 125.0 175.0)" fill="#FFFFFF"/>
+      <ellipse id="region-27" cx="55.0" cy="245.0" rx="16" ry="26" transform="rotate(45 55.0 245.0)" fill="#FFFFFF"/>
+      <ellipse id="region-28" cx="350.7" cy="35.0" rx="16" ry="26" transform="rotate(45 350.7 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-29" cx="280.7" cy="105.0" rx="16" ry="26" transform="rotate(45 280.7 105.0)" fill="#FFFFFF"/>
+      <ellipse id="region-30" cx="210.7" cy="175.0" rx="16" ry="26" transform="rotate(45 210.7 175.0)" fill="#FFFFFF"/>
+      <ellipse id="region-31" cx="140.7" cy="245.0" rx="16" ry="26" transform="rotate(45 140.7 245.0)" fill="#FFFFFF"/>
+      <ellipse id="region-32" cx="70.7" cy="315.0" rx="16" ry="26" transform="rotate(45 70.7 315.0)" fill="#FFFFFF"/>
+      <ellipse id="region-33" cx="0.7" cy="385.0" rx="16" ry="26" transform="rotate(45 0.7 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-34" cx="436.4" cy="35.0" rx="16" ry="26" transform="rotate(45 436.4 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-35" cx="366.4" cy="105.0" rx="16" ry="26" transform="rotate(45 366.4 105.0)" fill="#FFFFFF"/>
+      <ellipse id="region-36" cx="296.4" cy="175.0" rx="16" ry="26" transform="rotate(45 296.4 175.0)" fill="#FFFFFF"/>
+      <ellipse id="region-37" cx="226.4" cy="245.0" rx="16" ry="26" transform="rotate(45 226.4 245.0)" fill="#FFFFFF"/>
+      <ellipse id="region-38" cx="156.4" cy="315.0" rx="16" ry="26" transform="rotate(45 156.4 315.0)" fill="#FFFFFF"/>
+      <ellipse id="region-39" cx="86.4" cy="385.0" rx="16" ry="26" transform="rotate(45 86.4 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-40" cx="16.4" cy="455.0" rx="16" ry="26" transform="rotate(45 16.4 455.0)" fill="#FFFFFF"/>
+      <ellipse id="region-41" cx="522.1" cy="35.0" rx="16" ry="26" transform="rotate(45 522.1 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-42" cx="452.1" cy="105.0" rx="16" ry="26" transform="rotate(45 452.1 105.0)" fill="#FFFFFF"/>
+      <ellipse id="region-43" cx="382.1" cy="175.0" rx="16" ry="26" transform="rotate(45 382.1 175.0)" fill="#FFFFFF"/>
+      <ellipse id="region-44" cx="312.1" cy="245.0" rx="16" ry="26" transform="rotate(45 312.1 245.0)" fill="#FFFFFF"/>
+      <ellipse id="region-45" cx="242.1" cy="315.0" rx="16" ry="26" transform="rotate(45 242.1 315.0)" fill="#FFFFFF"/>
+      <ellipse id="region-46" cx="172.1" cy="385.0" rx="16" ry="26" transform="rotate(45 172.1 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-47" cx="102.1" cy="455.0" rx="16" ry="26" transform="rotate(45 102.1 455.0)" fill="#FFFFFF"/>
+      <ellipse id="region-48" cx="32.1" cy="525.0" rx="16" ry="26" transform="rotate(45 32.1 525.0)" fill="#FFFFFF"/>
+      <ellipse id="region-49" cx="607.9" cy="35.0" rx="16" ry="26" transform="rotate(45 607.9 35.0)" fill="#FFFFFF"/>
+      <ellipse id="region-50" cx="537.9" cy="105.0" rx="16" ry="26" transform="rotate(45 537.9 105.0)" fill="#FFFFFF"/>
+      <ellipse id="region-51" cx="467.9" cy="175.0" rx="16" ry="26" transform="rotate(45 467.9 175.0)" fill="#FFFFFF"/>
+      <ellipse id="region-52" cx="397.9" cy="245.0" rx="16" ry="26" transform="rotate(45 397.9 245.0)" fill="#FFFFFF"/>
+      <ellipse id="region-53" cx="327.9" cy="315.0" rx="16" ry="26" transform="rotate(45 327.9 315.0)" fill="#FFFFFF"/>
+      <ellipse id="region-54" cx="257.9" cy="385.0" rx="16" ry="26" transform="rotate(45 257.9 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-55" cx="187.9" cy="455.0" rx="16" ry="26" transform="rotate(45 187.9 455.0)" fill="#FFFFFF"/>
+      <ellipse id="region-56" cx="117.9" cy="525.0" rx="16" ry="26" transform="rotate(45 117.9 525.0)" fill="#FFFFFF"/>
+      <ellipse id="region-57" cx="47.9" cy="595.0" rx="16" ry="26" transform="rotate(45 47.9 595.0)" fill="#FFFFFF"/>
+      <ellipse id="region-58" cx="553.6" cy="175.0" rx="16" ry="26" transform="rotate(45 553.6 175.0)" fill="#FFFFFF"/>
+      <ellipse id="region-59" cx="483.6" cy="245.0" rx="16" ry="26" transform="rotate(45 483.6 245.0)" fill="#FFFFFF"/>
+      <ellipse id="region-60" cx="413.6" cy="315.0" rx="16" ry="26" transform="rotate(45 413.6 315.0)" fill="#FFFFFF"/>
+      <ellipse id="region-61" cx="343.6" cy="385.0" rx="16" ry="26" transform="rotate(45 343.6 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-62" cx="273.6" cy="455.0" rx="16" ry="26" transform="rotate(45 273.6 455.0)" fill="#FFFFFF"/>
+      <ellipse id="region-63" cx="203.6" cy="525.0" rx="16" ry="26" transform="rotate(45 203.6 525.0)" fill="#FFFFFF"/>
+      <ellipse id="region-64" cx="133.6" cy="595.0" rx="16" ry="26" transform="rotate(45 133.6 595.0)" fill="#FFFFFF"/>
+      <ellipse id="region-65" cx="569.3" cy="245.0" rx="16" ry="26" transform="rotate(45 569.3 245.0)" fill="#FFFFFF"/>
+      <ellipse id="region-66" cx="499.3" cy="315.0" rx="16" ry="26" transform="rotate(45 499.3 315.0)" fill="#FFFFFF"/>
+      <ellipse id="region-67" cx="429.3" cy="385.0" rx="16" ry="26" transform="rotate(45 429.3 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-68" cx="359.3" cy="455.0" rx="16" ry="26" transform="rotate(45 359.3 455.0)" fill="#FFFFFF"/>
+      <ellipse id="region-69" cx="289.3" cy="525.0" rx="16" ry="26" transform="rotate(45 289.3 525.0)" fill="#FFFFFF"/>
+      <ellipse id="region-70" cx="219.3" cy="595.0" rx="16" ry="26" transform="rotate(45 219.3 595.0)" fill="#FFFFFF"/>
+      <ellipse id="region-71" cx="585.0" cy="315.0" rx="16" ry="26" transform="rotate(45 585.0 315.0)" fill="#FFFFFF"/>
+      <ellipse id="region-72" cx="515.0" cy="385.0" rx="16" ry="26" transform="rotate(45 515.0 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-73" cx="445.0" cy="455.0" rx="16" ry="26" transform="rotate(45 445.0 455.0)" fill="#FFFFFF"/>
+      <ellipse id="region-74" cx="375.0" cy="525.0" rx="16" ry="26" transform="rotate(45 375.0 525.0)" fill="#FFFFFF"/>
+      <ellipse id="region-75" cx="305.0" cy="595.0" rx="16" ry="26" transform="rotate(45 305.0 595.0)" fill="#FFFFFF"/>
+      <ellipse id="region-76" cx="600.7" cy="385.0" rx="16" ry="26" transform="rotate(45 600.7 385.0)" fill="#FFFFFF"/>
+      <ellipse id="region-77" cx="530.7" cy="455.0" rx="16" ry="26" transform="rotate(45 530.7 455.0)" fill="#FFFFFF"/>
+      <ellipse id="region-78" cx="460.7" cy="525.0" rx="16" ry="26" transform="rotate(45 460.7 525.0)" fill="#FFFFFF"/>
+      <ellipse id="region-79" cx="390.7" cy="595.0" rx="16" ry="26" transform="rotate(45 390.7 595.0)" fill="#FFFFFF"/>
+      <ellipse id="region-80" cx="546.4" cy="525.0" rx="16" ry="26" transform="rotate(45 546.4 525.0)" fill="#FFFFFF"/>
+      <ellipse id="region-81" cx="476.4" cy="595.0" rx="16" ry="26" transform="rotate(45 476.4 595.0)" fill="#FFFFFF"/>
+      <ellipse id="region-82" cx="562.1" cy="595.0" rx="16" ry="26" transform="rotate(45 562.1 595.0)" fill="#FFFFFF"/>
+    </g>
+  </g>
+</svg>

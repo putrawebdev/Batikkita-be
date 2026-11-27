@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Kawung</title>
+  <desc>Template mewarnai motif geometris terinspirasi Kawung (original).</desc>
+  <g id="regions" stroke="#4B2E1F" stroke-width="2" stroke-linejoin="round">
+    <rect id="region-1" x="0" y="0" width="600" height="600" fill="#FFFFFF"/>
+    <ellipse id="region-2" cx="120.0" cy="60.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-3" cx="180.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-4" cx="120.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-5" cx="60.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-6" cx="120.0" cy="120.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-7" cx="120.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-8" cx="180.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-9" cx="120.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-10" cx="60.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-11" cx="120.0" cy="240.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-12" cx="120.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-13" cx="180.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-14" cx="120.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-15" cx="60.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-16" cx="120.0" cy="360.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-17" cx="120.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-18" cx="180.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-19" cx="120.0" cy="540.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-20" cx="60.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-21" cx="120.0" cy="480.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-22" cx="240.0" cy="60.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-23" cx="300.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-24" cx="240.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-25" cx="180.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-26" cx="240.0" cy="120.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-27" cx="240.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-28" cx="300.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-29" cx="240.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-30" cx="180.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-31" cx="240.0" cy="240.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-32" cx="240.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-33" cx="300.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-34" cx="240.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-35" cx="180.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-36" cx="240.0" cy="360.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-37" cx="240.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-38" cx="300.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-39" cx="240.0" cy="540.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-40" cx="180.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-41" cx="240.0" cy="480.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-42" cx="360.0" cy="60.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-43" cx="420.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-44" cx="360.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-45" cx="300.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-46" cx="360.0" cy="120.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-47" cx="360.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-48" cx="420.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-49" cx="360.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-50" cx="300.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-51" cx="360.0" cy="240.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-52" cx="360.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-53" cx="420.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-54" cx="360.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-55" cx="300.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-56" cx="360.0" cy="360.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-57" cx="360.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-58" cx="420.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-59" cx="360.0" cy="540.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-60" cx="300.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-61" cx="360.0" cy="480.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-62" cx="480.0" cy="60.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-63" cx="540.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-64" cx="480.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-65" cx="420.0" cy="120.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-66" cx="480.0" cy="120.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-67" cx="480.0" cy="180.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-68" cx="540.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-69" cx="480.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-70" cx="420.0" cy="240.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-71" cx="480.0" cy="240.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-72" cx="480.0" cy="300.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-73" cx="540.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-74" cx="480.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-75" cx="420.0" cy="360.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-76" cx="480.0" cy="360.0" r="7" fill="#FFFFFF"/>
+    <ellipse id="region-77" cx="480.0" cy="420.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-78" cx="540.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <ellipse id="region-79" cx="480.0" cy="540.0" rx="32" ry="60" fill="#FFFFFF"/>
+    <ellipse id="region-80" cx="420.0" cy="480.0" rx="60" ry="32" fill="#FFFFFF"/>
+    <circle id="region-81" cx="480.0" cy="480.0" r="7" fill="#FFFFFF"/>
+    <circle id="region-82" cx="60.0" cy="60.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-83" cx="60.0" cy="180.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-84" cx="60.0" cy="300.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-85" cx="60.0" cy="420.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-86" cx="60.0" cy="540.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-87" cx="180.0" cy="60.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-88" cx="180.0" cy="180.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-89" cx="180.0" cy="300.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-90" cx="180.0" cy="420.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-91" cx="180.0" cy="540.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-92" cx="300.0" cy="60.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-93" cx="300.0" cy="180.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-94" cx="300.0" cy="300.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-95" cx="300.0" cy="420.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-96" cx="300.0" cy="540.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-97" cx="420.0" cy="60.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-98" cx="420.0" cy="180.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-99" cx="420.0" cy="300.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-100" cx="420.0" cy="420.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-101" cx="420.0" cy="540.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-102" cx="540.0" cy="60.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-103" cx="540.0" cy="180.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-104" cx="540.0" cy="300.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-105" cx="540.0" cy="420.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-106" cx="540.0" cy="540.0" r="9" fill="#FFFFFF"/>
+  </g>
+</svg>

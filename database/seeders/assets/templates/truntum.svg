@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Truntum</title>
+  <desc>Template mewarnai motif bunga bintang terinspirasi Truntum (original).</desc>
+  <g id="regions" stroke="#4B2E1F" stroke-width="2" stroke-linejoin="round">
+    <rect id="region-1" x="0" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-2" x="0" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-3" x="0" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-4" x="0" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-5" x="150" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-6" x="150" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-7" x="150" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-8" x="150" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-9" x="300" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-10" x="300" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-11" x="300" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-12" x="300" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-13" x="450" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-14" x="450" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-15" x="450" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-16" x="450" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <polygon id="region-17" points="75.0,17.0 84.2,52.8 116.0,34.0 97.2,65.8 133.0,75.0 97.2,84.2 116.0,116.0 84.2,97.2 75.0,133.0 65.8,97.2 34.0,116.0 52.8,84.2 17.0,75.0 52.8,65.8 34.0,34.0 65.8,52.8" fill="#FFFFFF"/>
+    <circle id="region-18" cx="75.0" cy="75.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-19" points="75.0,167.0 84.2,202.8 116.0,184.0 97.2,215.8 133.0,225.0 97.2,234.2 116.0,266.0 84.2,247.2 75.0,283.0 65.8,247.2 34.0,266.0 52.8,234.2 17.0,225.0 52.8,215.8 34.0,184.0 65.8,202.8" fill="#FFFFFF"/>
+    <circle id="region-20" cx="75.0" cy="225.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-21" points="75.0,317.0 84.2,352.8 116.0,334.0 97.2,365.8 133.0,375.0 97.2,384.2 116.0,416.0 84.2,397.2 75.0,433.0 65.8,397.2 34.0,416.0 52.8,384.2 17.0,375.0 52.8,365.8 34.0,334.0 65.8,352.8" fill="#FFFFFF"/>
+    <circle id="region-22" cx="75.0" cy="375.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-23" points="75.0,467.0 84.2,502.8 116.0,484.0 97.2,515.8 133.0,525.0 97.2,534.2 116.0,566.0 84.2,547.2 75.0,583.0 65.8,547.2 34.0,566.0 52.8,534.2 17.0,525.0 52.8,515.8 34.0,484.0 65.8,502.8" fill="#FFFFFF"/>
+    <circle id="region-24" cx="75.0" cy="525.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-25" points="225.0,17.0 234.2,52.8 266.0,34.0 247.2,65.8 283.0,75.0 247.2,84.2 266.0,116.0 234.2,97.2 225.0,133.0 215.8,97.2 184.0,116.0 202.8,84.2 167.0,75.0 202.8,65.8 184.0,34.0 215.8,52.8" fill="#FFFFFF"/>
+    <circle id="region-26" cx="225.0" cy="75.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-27" points="225.0,167.0 234.2,202.8 266.0,184.0 247.2,215.8 283.0,225.0 247.2,234.2 266.0,266.0 234.2,247.2 225.0,283.0 215.8,247.2 184.0,266.0 202.8,234.2 167.0,225.0 202.8,215.8 184.0,184.0 215.8,202.8" fill="#FFFFFF"/>
+    <circle id="region-28" cx="225.0" cy="225.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-29" points="225.0,317.0 234.2,352.8 266.0,334.0 247.2,365.8 283.0,375.0 247.2,384.2 266.0,416.0 234.2,397.2 225.0,433.0 215.8,397.2 184.0,416.0 202.8,384.2 167.0,375.0 202.8,365.8 184.0,334.0 215.8,352.8" fill="#FFFFFF"/>
+    <circle id="region-30" cx="225.0" cy="375.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-31" points="225.0,467.0 234.2,502.8 266.0,484.0 247.2,515.8 283.0,525.0 247.2,534.2 266.0,566.0 234.2,547.2 225.0,583.0 215.8,547.2 184.0,566.0 202.8,534.2 167.0,525.0 202.8,515.8 184.0,484.0 215.8,502.8" fill="#FFFFFF"/>
+    <circle id="region-32" cx="225.0" cy="525.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-33" points="375.0,17.0 384.2,52.8 416.0,34.0 397.2,65.8 433.0,75.0 397.2,84.2 416.0,116.0 384.2,97.2 375.0,133.0 365.8,97.2 334.0,116.0 352.8,84.2 317.0,75.0 352.8,65.8 334.0,34.0 365.8,52.8" fill="#FFFFFF"/>
+    <circle id="region-34" cx="375.0" cy="75.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-35" points="375.0,167.0 384.2,202.8 416.0,184.0 397.2,215.8 433.0,225.0 397.2,234.2 416.0,266.0 384.2,247.2 375.0,283.0 365.8,247.2 334.0,266.0 352.8,234.2 317.0,225.0 352.8,215.8 334.0,184.0 365.8,202.8" fill="#FFFFFF"/>
+    <circle id="region-36" cx="375.0" cy="225.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-37" points="375.0,317.0 384.2,352.8 416.0,334.0 397.2,365.8 433.0,375.0 397.2,384.2 416.0,416.0 384.2,397.2 375.0,433.0 365.8,397.2 334.0,416.0 352.8,384.2 317.0,375.0 352.8,365.8 334.0,334.0 365.8,352.8" fill="#FFFFFF"/>
+    <circle id="region-38" cx="375.0" cy="375.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-39" points="375.0,467.0 384.2,502.8 416.0,484.0 397.2,515.8 433.0,525.0 397.2,534.2 416.0,566.0 384.2,547.2 375.0,583.0 365.8,547.2 334.0,566.0 352.8,534.2 317.0,525.0 352.8,515.8 334.0,484.0 365.8,502.8" fill="#FFFFFF"/>
+    <circle id="region-40" cx="375.0" cy="525.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-41" points="525.0,17.0 534.2,52.8 566.0,34.0 547.2,65.8 583.0,75.0 547.2,84.2 566.0,116.0 534.2,97.2 525.0,133.0 515.8,97.2 484.0,116.0 502.8,84.2 467.0,75.0 502.8,65.8 484.0,34.0 515.8,52.8" fill="#FFFFFF"/>
+    <circle id="region-42" cx="525.0" cy="75.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-43" points="525.0,167.0 534.2,202.8 566.0,184.0 547.2,215.8 583.0,225.0 547.2,234.2 566.0,266.0 534.2,247.2 525.0,283.0 515.8,247.2 484.0,266.0 502.8,234.2 467.0,225.0 502.8,215.8 484.0,184.0 515.8,202.8" fill="#FFFFFF"/>
+    <circle id="region-44" cx="525.0" cy="225.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-45" points="525.0,317.0 534.2,352.8 566.0,334.0 547.2,365.8 583.0,375.0 547.2,384.2 566.0,416.0 534.2,397.2 525.0,433.0 515.8,397.2 484.0,416.0 502.8,384.2 467.0,375.0 502.8,365.8 484.0,334.0 515.8,352.8" fill="#FFFFFF"/>
+    <circle id="region-46" cx="525.0" cy="375.0" r="9" fill="#FFFFFF"/>
+    <polygon id="region-47" points="525.0,467.0 534.2,502.8 566.0,484.0 547.2,515.8 583.0,525.0 547.2,534.2 566.0,566.0 534.2,547.2 525.0,583.0 515.8,547.2 484.0,566.0 502.8,534.2 467.0,525.0 502.8,515.8 484.0,484.0 515.8,502.8" fill="#FFFFFF"/>
+    <circle id="region-48" cx="525.0" cy="525.0" r="9" fill="#FFFFFF"/>
+    <circle id="region-49" cx="0" cy="0" r="8" fill="#FFFFFF"/>
+    <circle id="region-50" cx="0" cy="150" r="8" fill="#FFFFFF"/>
+    <circle id="region-51" cx="0" cy="300" r="8" fill="#FFFFFF"/>
+    <circle id="region-52" cx="0" cy="450" r="8" fill="#FFFFFF"/>
+    <circle id="region-53" cx="0" cy="600" r="8" fill="#FFFFFF"/>
+    <circle id="region-54" cx="150" cy="0" r="8" fill="#FFFFFF"/>
+    <circle id="region-55" cx="150" cy="150" r="8" fill="#FFFFFF"/>
+    <circle id="region-56" cx="150" cy="300" r="8" fill="#FFFFFF"/>
+    <circle id="region-57" cx="150" cy="450" r="8" fill="#FFFFFF"/>
+    <circle id="region-58" cx="150" cy="600" r="8" fill="#FFFFFF"/>
+    <circle id="region-59" cx="300" cy="0" r="8" fill="#FFFFFF"/>
+    <circle id="region-60" cx="300" cy="150" r="8" fill="#FFFFFF"/>
+    <circle id="region-61" cx="300" cy="300" r="8" fill="#FFFFFF"/>
+    <circle id="region-62" cx="300" cy="450" r="8" fill="#FFFFFF"/>
+    <circle id="region-63" cx="300" cy="600" r="8" fill="#FFFFFF"/>
+    <circle id="region-64" cx="450" cy="0" r="8" fill="#FFFFFF"/>
+    <circle id="region-65" cx="450" cy="150" r="8" fill="#FFFFFF"/>
+    <circle id="region-66" cx="450" cy="300" r="8" fill="#FFFFFF"/>
+    <circle id="region-67" cx="450" cy="450" r="8" fill="#FFFFFF"/>
+    <circle id="region-68" cx="450" cy="600" r="8" fill="#FFFFFF"/>
+    <circle id="region-69" cx="600" cy="0" r="8" fill="#FFFFFF"/>
+    <circle id="region-70" cx="600" cy="150" r="8" fill="#FFFFFF"/>
+    <circle id="region-71" cx="600" cy="300" r="8" fill="#FFFFFF"/>
+    <circle id="region-72" cx="600" cy="450" r="8" fill="#FFFFFF"/>
+    <circle id="region-73" cx="600" cy="600" r="8" fill="#FFFFFF"/>
+  </g>
+</svg>
