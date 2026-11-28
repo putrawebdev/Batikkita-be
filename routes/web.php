@@ -10,7 +10,19 @@ Route::get('/', function () {
 Route::get('/storage/{path}', function (string $path) {
     $disk = Storage::disk('public');
 
-    abort_unless($disk->exists($path), 404);
+    if ($disk->exists($path)) {
+        return $disk->response($path);
+    }
 
-    return $disk->response($path);
+    if (str_starts_with($path, 'templates/') && str_ends_with($path, '.svg')) {
+        $bundled = database_path('seeders/assets/templates/' . basename($path));
+        if (is_file($bundled)) {
+            return response()->file($bundled, [
+                'Content-Type' => 'image/svg+xml',
+                'Cache-Control' => 'public, max-age=86400',
+            ]);
+        }
+    }
+
+    abort(404);
 })->where('path', '.*');

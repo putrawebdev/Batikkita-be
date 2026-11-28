@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Lasem</title>
+  <desc>Template mewarnai ornamen flora pesisir terinspirasi Batik Lasem.</desc>
+  <g id="regions" stroke="#4B2E1F" stroke-width="2" stroke-linejoin="round">
+    <rect id="region-1" x="0" y="0" width="600" height="600" fill="#FFFFFF"/>
+    <circle id="region-2" cx="300" cy="300" r="92" fill="#FFFFFF"/>
+    <ellipse id="region-3" cx="300" cy="105" rx="42" ry="82" fill="#FFFFFF"/>
+    <ellipse id="region-4" cx="300" cy="495" rx="42" ry="82" fill="#FFFFFF"/>
+    <ellipse id="region-5" cx="105" cy="300" rx="82" ry="42" fill="#FFFFFF"/>
+    <ellipse id="region-6" cx="495" cy="300" rx="82" ry="42" fill="#FFFFFF"/>
+    <ellipse id="region-7" cx="160" cy="160" rx="68" ry="34" transform="rotate(-45 160 160)" fill="#FFFFFF"/>
+    <ellipse id="region-8" cx="440" cy="160" rx="68" ry="34" transform="rotate(45 440 160)" fill="#FFFFFF"/>
+    <ellipse id="region-9" cx="160" cy="440" rx="68" ry="34" transform="rotate(45 160 440)" fill="#FFFFFF"/>
+    <ellipse id="region-10" cx="440" cy="440" rx="68" ry="34" transform="rotate(-45 440 440)" fill="#FFFFFF"/>
+    <polygon id="region-11" points="300,150 315,220 385,185 350,255 420,300 350,345 385,415 315,380 300,450 285,380 215,415 250,345 180,300 250,255 215,185 285,220" fill="#FFFFFF"/>
+    <circle id="region-12" cx="300" cy="300" r="35" fill="#FFFFFF"/>
+    <circle id="region-13" cx="300" cy="70" r="18" fill="#FFFFFF"/>
+    <circle id="region-14" cx="300" cy="530" r="18" fill="#FFFFFF"/>
+    <circle id="region-15" cx="70" cy="300" r="18" fill="#FFFFFF"/>
+    <circle id="region-16" cx="530" cy="300" r="18" fill="#FFFFFF"/>
+    <circle id="region-17" cx="135" cy="135" r="18" fill="#FFFFFF"/>
+    <circle id="region-18" cx="465" cy="135" r="18" fill="#FFFFFF"/>
+    <circle id="region-19" cx="135" cy="465" r="18" fill="#FFFFFF"/>
+    <circle id="region-20" cx="465" cy="465" r="18" fill="#FFFFFF"/>
+    <ellipse id="region-21" cx="300" cy="25" rx="24" ry="12" fill="#FFFFFF"/>
+    <ellipse id="region-22" cx="300" cy="575" rx="24" ry="12" fill="#FFFFFF"/>
+    <ellipse id="region-23" cx="25" cy="300" rx="12" ry="24" fill="#FFFFFF"/>
+    <ellipse id="region-24" cx="575" cy="300" rx="12" ry="24" fill="#FFFFFF"/>
+  </g>
+</svg>

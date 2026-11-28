@@ -18,6 +18,12 @@ class ColoringTemplateSeeder extends Seeder
              'description' => 'Pita diagonal dengan ornamen oval terinspirasi Parang.'],
             ['file' => 'truntum', 'motif' => 'batik-truntum', 'name' => 'Truntum Bintang',
              'description' => 'Bunga bintang bertebaran terinspirasi Truntum.'],
+            ['file' => 'sidomukti', 'motif' => 'batik-sidomukti', 'name' => 'Sidomukti Sejahtera',
+             'description' => 'Ornamen simetris yang terinspirasi Sidomukti, penuh harapan sejahtera.'],
+            ['file' => 'sekar-jagad', 'motif' => 'batik-sekar-jagad', 'name' => 'Sekar Jagad Nusantara',
+             'description' => 'Bidang mosaik beragam ornamen terinspirasi Sekar Jagad.'],
+            ['file' => 'lasem', 'motif' => 'batik-lasem', 'name' => 'Lasem Pesisir',
+             'description' => 'Pola flora pesisir bergaya Lasem dengan aksen merah khas.'],
         ];
 
         foreach ($templates as $t) {

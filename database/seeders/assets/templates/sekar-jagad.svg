@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Sekar Jagad</title>
+  <desc>Template mewarnai bidang beragam terinspirasi Sekar Jagad.</desc>
+  <g id="regions" stroke="#4B2E1F" stroke-width="2" stroke-linejoin="round">
+    <rect id="region-1" x="0" y="0" width="600" height="600" fill="#FFFFFF"/>
+    <polygon id="region-2" points="0,0 200,0 160,170 0,210" fill="#FFFFFF"/>
+    <polygon id="region-3" points="200,0 400,0 360,150 160,170" fill="#FFFFFF"/>
+    <polygon id="region-4" points="400,0 600,0 600,190 360,150" fill="#FFFFFF"/>
+    <polygon id="region-5" points="0,210 160,170 210,360 0,390" fill="#FFFFFF"/>
+    <polygon id="region-6" points="160,170 360,150 430,330 210,360" fill="#FFFFFF"/>
+    <polygon id="region-7" points="360,150 600,190 600,390 430,330" fill="#FFFFFF"/>
+    <polygon id="region-8" points="0,390 210,360 270,600 0,600" fill="#FFFFFF"/>
+    <polygon id="region-9" points="210,360 430,330 500,600 270,600" fill="#FFFFFF"/>
+    <polygon id="region-10" points="430,330 600,390 600,600 500,600" fill="#FFFFFF"/>
+    <circle id="region-11" cx="95" cy="95" r="38" fill="#FFFFFF"/>
+    <ellipse id="region-12" cx="275" cy="72" rx="55" ry="28" transform="rotate(-18 275 72)" fill="#FFFFFF"/>
+    <polygon id="region-13" points="480,50 510,95 565,82 535,130 590,155 520,160 490,205 470,155 410,150 455,115" fill="#FFFFFF"/>
+    <circle id="region-14" cx="82" cy="280" r="45" fill="#FFFFFF"/>
+    <polygon id="region-15" points="290,205 320,250 380,260 335,300 345,360 290,330 235,360 245,300 200,260 260,250" fill="#FFFFFF"/>
+    <ellipse id="region-16" cx="515" cy="278" rx="60" ry="35" transform="rotate(25 515 278)" fill="#FFFFFF"/>
+    <polygon id="region-17" points="110,420 150,455 135,510 175,545 115,555 72,520 50,465" fill="#FFFFFF"/>
+    <circle id="region-18" cx="340" cy="460" r="58" fill="#FFFFFF"/>
+    <polygon id="region-19" points="510,420 545,455 585,445 560,500 590,545 530,535 500,575 480,520 425,510 470,470" fill="#FFFFFF"/>
+    <circle id="region-20" cx="95" cy="95" r="10" fill="#FFFFFF"/>
+    <circle id="region-21" cx="275" cy="72" r="10" fill="#FFFFFF"/>
+    <circle id="region-22" cx="500" cy="125" r="10" fill="#FFFFFF"/>
+    <circle id="region-23" cx="82" cy="280" r="12" fill="#FFFFFF"/>
+    <circle id="region-24" cx="290" cy="280" r="12" fill="#FFFFFF"/>
+    <circle id="region-25" cx="515" cy="278" r="12" fill="#FFFFFF"/>
+    <circle id="region-26" cx="115" cy="485" r="12" fill="#FFFFFF"/>
+    <circle id="region-27" cx="340" cy="460" r="14" fill="#FFFFFF"/>
+    <circle id="region-28" cx="510" cy="500" r="12" fill="#FFFFFF"/>
+  </g>
+</svg>

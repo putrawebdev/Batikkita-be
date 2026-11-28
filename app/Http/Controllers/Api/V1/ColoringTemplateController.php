@@ -37,10 +37,24 @@ class ColoringTemplateController extends Controller
         $template = ColoringTemplate::published()->with('motif')->findOrFail($id);
 
         $disk = Storage::disk('public');
-        abort_unless($disk->exists($template->svg_path), 404, 'File template tidak ditemukan.');
+        $content = $disk->exists($template->svg_path)
+            ? $disk->get($template->svg_path)
+            : $this->readBundledTemplate($template->svg_path);
 
-        $template->setAttribute('svg_content', $disk->get($template->svg_path));
+        abort_unless($content !== null, 404, 'File template tidak ditemukan.');
+        $template->setAttribute('svg_content', $content);
 
         return new ColoringTemplateResource($template);
+    }
+
+    private function readBundledTemplate(?string $path): ?string
+    {
+        if (! $path) {
+            return null;
+        }
+
+        $file = database_path('seeders/assets/templates/' . basename($path));
+
+        return is_file($file) ? file_get_contents($file) ?: null : null;
     }
 }

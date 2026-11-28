@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Sidomukti</title>
+  <desc>Template mewarnai motif simetris terinspirasi Sidomukti.</desc>
+  <g id="regions" stroke="#4B2E1F" stroke-width="2" stroke-linejoin="round">
+    <rect id="region-1" x="0" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-2" x="150" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-3" x="300" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-4" x="450" y="0" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-5" x="0" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-6" x="150" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-7" x="300" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-8" x="450" y="150" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-9" x="0" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-10" x="150" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-11" x="300" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-12" x="450" y="300" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-13" x="0" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-14" x="150" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-15" x="300" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <rect id="region-16" x="450" y="450" width="150" height="150" fill="#FFFFFF"/>
+    <circle id="region-17" cx="75" cy="75" r="48" fill="#FFFFFF"/>
+    <circle id="region-18" cx="225" cy="75" r="48" fill="#FFFFFF"/>
+    <circle id="region-19" cx="375" cy="75" r="48" fill="#FFFFFF"/>
+    <circle id="region-20" cx="525" cy="75" r="48" fill="#FFFFFF"/>
+    <circle id="region-21" cx="75" cy="225" r="48" fill="#FFFFFF"/>
+    <circle id="region-22" cx="225" cy="225" r="48" fill="#FFFFFF"/>
+    <circle id="region-23" cx="375" cy="225" r="48" fill="#FFFFFF"/>
+    <circle id="region-24" cx="525" cy="225" r="48" fill="#FFFFFF"/>
+    <circle id="region-25" cx="75" cy="375" r="48" fill="#FFFFFF"/>
+    <circle id="region-26" cx="225" cy="375" r="48" fill="#FFFFFF"/>
+    <circle id="region-27" cx="375" cy="375" r="48" fill="#FFFFFF"/>
+    <circle id="region-28" cx="525" cy="375" r="48" fill="#FFFFFF"/>
+    <circle id="region-29" cx="75" cy="525" r="48" fill="#FFFFFF"/>
+    <circle id="region-30" cx="225" cy="525" r="48" fill="#FFFFFF"/>
+    <circle id="region-31" cx="375" cy="525" r="48" fill="#FFFFFF"/>
+    <circle id="region-32" cx="525" cy="525" r="48" fill="#FFFFFF"/>
+    <polygon id="region-33" points="75,25 91,59 125,75 91,91 75,125 59,91 25,75 59,59" fill="#FFFFFF"/>
+    <polygon id="region-34" points="225,25 241,59 275,75 241,91 225,125 209,91 175,75 209,59" fill="#FFFFFF"/>
+    <polygon id="region-35" points="375,25 391,59 425,75 391,91 375,125 359,91 325,75 359,59" fill="#FFFFFF"/>
+    <polygon id="region-36" points="525,25 541,59 575,75 541,91 525,125 509,91 475,75 509,59" fill="#FFFFFF"/>
+    <polygon id="region-37" points="75,175 91,209 125,225 91,241 75,275 59,241 25,225 59,209" fill="#FFFFFF"/>
+    <polygon id="region-38" points="225,175 241,209 275,225 241,241 225,275 209,241 175,225 209,209" fill="#FFFFFF"/>
+    <polygon id="region-39" points="375,175 391,209 425,225 391,241 375,275 359,241 325,225 359,209" fill="#FFFFFF"/>
+    <polygon id="region-40" points="525,175 541,209 575,225 541,241 525,275 509,241 475,225 509,209" fill="#FFFFFF"/>
+  </g>
+</svg>
