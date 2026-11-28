@@ -15,7 +15,7 @@ Route::get('/storage/{path}', function (string $path) {
         if (is_file($bundled)) {
             return response()->file($bundled, [
                 'Content-Type' => 'image/svg+xml',
-                'Cache-Control' => 'public, max-age=86400',
+                'Cache-Control' => 'no-cache, must-revalidate',
             ]);
         }
     }

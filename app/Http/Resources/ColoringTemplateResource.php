@@ -17,7 +17,9 @@ class ColoringTemplateResource extends JsonResource
             'name' => $this->name,
             'description' => $this->description,
             'category' => $this->category,
-            'preview_image' => Media::url($this->preview_image),
+            'preview_image' => $this->preview_image
+                ? Media::url($this->preview_image) . '?v=' . ($this->updated_at?->timestamp ?? '1')
+                : null,
             'motif' => $this->whenLoaded('motif', fn () => $this->motif ? [
                 'name' => $this->motif->name,
                 'slug' => $this->motif->slug,
