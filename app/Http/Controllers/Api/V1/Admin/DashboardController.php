@@ -12,21 +12,9 @@ use App\Models\QuizAttempt;
 use App\Models\Tutorial;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Facades\Storage;
 
 class DashboardController extends Controller
 {
-    public function storageDiagnostic()
-    {
-        $disk = Storage::disk('public');
-
-        return response()->json(['data' => [
-            'configured_root' => config('filesystems.disks.public.root'),
-            'resolved_path' => $disk->path(''),
-            'motif_files' => $disk->files('motifs'),
-        ]]);
-    }
-
     public function index()
     {
         $types = [

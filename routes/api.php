@@ -85,7 +85,6 @@ Route::prefix('v1')->group(function () {
     Route::middleware(['auth:sanctum', EnsureUserIsActive::class, 'admin'])->prefix('admin')->group(function () {
         Route::get('/ping', fn () => ['ok' => true]); // sementara, untuk tes middleware
         Route::get('/dashboard', [DashboardController::class, 'index']);
-        Route::get('/storage-diagnostic', [DashboardController::class, 'storageDiagnostic']);
         Route::post('/uploads/image', [UploadController::class, 'image'])->middleware('throttle:60,1');
 
         // CRUD standar: daftar, detail, simpan, ubah, hapus, ubah status

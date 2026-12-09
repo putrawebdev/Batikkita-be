@@ -75,6 +75,32 @@ class SeederTest extends TestCase
         }
     }
 
+    public function test_template_kawung_tidak_menghitung_area_geometri_yang_bertumpuk(): void
+    {
+        $dom = new \DOMDocument();
+        $svg = file_get_contents(database_path('seeders/assets/templates/kawung.svg'));
+        $this->assertTrue($dom->loadXML($svg));
+
+        $geometries = [];
+        foreach ($dom->getElementsByTagName('*') as $element) {
+            if (! preg_match('/^region-\d+$/', $element->getAttribute('id'))) {
+                continue;
+            }
+
+            $attributes = [];
+            foreach ($element->attributes as $attribute) {
+                if (! in_array($attribute->name, ['id', 'fill'], true)) {
+                    $attributes[$attribute->name] = $attribute->value;
+                }
+            }
+            ksort($attributes);
+
+            $geometry = $element->localName . ':' . json_encode($attributes);
+            $this->assertArrayNotHasKey($geometry, $geometries, 'Kawung memiliki area yang tertutup duplikat.');
+            $geometries[$geometry] = true;
+        }
+    }
+
     public function test_template_terhubung_ke_motif_dan_materi_ke_motif(): void
     {
         $this->assertSame('Batik Kawung', ColoringTemplate::where('name', 'Kawung Klasik')->first()->motif->name);
