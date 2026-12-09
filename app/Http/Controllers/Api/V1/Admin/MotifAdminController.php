@@ -8,6 +8,7 @@ use App\Support\ImageStore;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Storage;
 
 class MotifAdminController extends AdminResourceController
 {
@@ -64,7 +65,9 @@ class MotifAdminController extends AdminResourceController
         ]);
 
         $path = $request->file('image')->store('motifs', 'public');
-        $makePrimary = ! $motif->images()->exists() || $request->boolean('is_primary');
+        $currentPrimary = $motif->images()->where('is_primary', true)->first();
+        $hasStoredPrimary = $currentPrimary && Storage::disk('public')->exists($currentPrimary->image_path);
+        $makePrimary = ! $hasStoredPrimary || $request->boolean('is_primary');
 
         DB::transaction(function () use ($motif, $path, $makePrimary) {
             if ($makePrimary) {

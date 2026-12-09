@@ -180,6 +180,21 @@ class AdminContentApiTest extends TestCase
         $this->admin()->postJson("/api/v1/admin/motifs/{$id}/images", ['image' => UploadedFile::fake()->createWithContent('x.txt', 'bukan gambar')])->assertStatus(422);
     }
 
+    public function test_upload_menggantikan_foto_utama_bawaan_yang_file_nya_tidak_ada(): void
+    {
+        $id = Motif::where('slug', 'batik-kawung')->value('id');
+
+        $response = $this->admin()->postJson("/api/v1/admin/motifs/{$id}/images", [
+            'image' => $this->png('kawung.png'),
+        ])->assertCreated();
+
+        $primary = collect($response->json('data.images'))->firstWhere('is_primary', true);
+        $this->assertNotNull($primary);
+        $path = Motif::find($id)->images()->where('is_primary', true)->value('image_path');
+        $this->assertNotSame('motifs/batik-kawung.jpg', $path);
+        Storage::disk('public')->assertExists($path);
+    }
+
     // ---------- Materi ----------
 
     public function test_materi_isi_dibersihkan_dan_motif_terhubung(): void
