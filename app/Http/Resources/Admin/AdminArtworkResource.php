@@ -14,8 +14,6 @@ class AdminArtworkResource extends JsonResource
             'id' => $this->id,
             'title' => $this->title,
             'image' => Media::url($this->image_path),
-            'is_public' => $this->is_public,
-            'is_hidden' => $this->is_hidden,
             'template' => $this->whenLoaded('template', fn () => $this->template ? [
                 'id' => $this->template->id,
                 'name' => $this->template->name,

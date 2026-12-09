@@ -2,7 +2,6 @@
 
 use App\Http\Controllers\Api\V1\Admin\ColoringTemplateAdminController;
 use App\Http\Controllers\Api\V1\Admin\DashboardController;
-use App\Http\Controllers\Api\V1\Admin\GalleryModerationController;
 use App\Http\Controllers\Api\V1\Admin\LearningMaterialAdminController;
 use App\Http\Controllers\Api\V1\Admin\MotifAdminController;
 use App\Http\Controllers\Api\V1\Admin\QuizAdminController;
@@ -13,7 +12,6 @@ use App\Http\Controllers\Api\V1\Admin\UserAdminController;
 use App\Http\Controllers\Api\V1\ArtworkController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\ColoringTemplateController;
-use App\Http\Controllers\Api\V1\GalleryController;
 use App\Http\Controllers\Api\V1\LearningMaterialController;
 use App\Http\Controllers\Api\V1\LearningProgressController;
 use App\Http\Controllers\Api\V1\MotifController;
@@ -52,9 +50,6 @@ Route::prefix('v1')->group(function () {
     Route::get('/coloring-templates', [ColoringTemplateController::class, 'index']);
     Route::get('/coloring-templates/{id}', [ColoringTemplateController::class, 'show'])->whereNumber('id');
 
-    Route::get('/gallery', [GalleryController::class, 'index']);
-    Route::get('/gallery/{id}', [GalleryController::class, 'show'])->whereNumber('id');
-
     Route::get('/settings', [PublicSettingsController::class, 'show']);
 
     // --- Perlu login ---
@@ -76,9 +71,6 @@ Route::prefix('v1')->group(function () {
         Route::get('/artworks/{id}', [ArtworkController::class, 'show'])->whereNumber('id');
         Route::put('/artworks/{id}', [ArtworkController::class, 'update'])->whereNumber('id')->middleware('throttle:60,1');
         Route::delete('/artworks/{id}', [ArtworkController::class, 'destroy'])->whereNumber('id');
-        Route::post('/artworks/{id}/publish', [ArtworkController::class, 'publish'])->whereNumber('id');
-        Route::post('/artworks/{id}/unpublish', [ArtworkController::class, 'unpublish'])->whereNumber('id');
-
         // Riwayat quiz
         Route::get('/my-quiz-history', [QuizHistoryController::class, 'index']);
         Route::get('/quiz-attempts', [QuizHistoryController::class, 'index']);
@@ -134,13 +126,6 @@ Route::prefix('v1')->group(function () {
         Route::get('/users', [UserAdminController::class, 'index']);
         Route::get('/users/{id}', [UserAdminController::class, 'show'])->whereNumber('id');
         Route::patch('/users/{id}', [UserAdminController::class, 'update'])->whereNumber('id');
-
-        // Moderasi galeri
-        Route::get('/gallery', [GalleryModerationController::class, 'index']);
-        Route::get('/gallery/{id}', [GalleryModerationController::class, 'show'])->whereNumber('id');
-        Route::post('/gallery/{id}/hide', [GalleryModerationController::class, 'hide'])->whereNumber('id');
-        Route::post('/gallery/{id}/unhide', [GalleryModerationController::class, 'unhide'])->whereNumber('id');
-        Route::delete('/gallery/{id}', [GalleryModerationController::class, 'destroy'])->whereNumber('id');
 
         // Pengaturan website (profil admin & ganti password memakai /profile dan /profile/password)
         Route::get('/settings', [SettingsController::class, 'show']);

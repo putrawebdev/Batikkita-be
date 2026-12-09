@@ -71,7 +71,7 @@ class AdminManageApiTest extends TestCase
 
     public function test_hanya_admin_yang_boleh(): void
     {
-        foreach (['/users', '/gallery', '/settings'] as $path) {
+        foreach (['/users', '/settings'] as $path) {
             $this->sebagaiGuest();
             $this->getJson('/api/v1/admin' . $path)->assertStatus(401);
             $this->masuk($this->demo())->getJson('/api/v1/admin' . $path)->assertForbidden();
@@ -181,56 +181,6 @@ class AdminManageApiTest extends TestCase
         $this->masuk($user->fresh())->getJson('/api/v1/me')->assertOk();
     }
 
-    // ---------- Moderasi galeri ----------
-
-    public function test_moderasi_galeri(): void
-    {
-        $user = $this->demo();
-        $a = $this->karya($user, ['title' => 'Publik A', 'image_path' => 'artworks/a.png', 'is_public' => true]);
-        $b = $this->karya($user, ['title' => 'Publik B', 'image_path' => 'artworks/b.png', 'is_public' => true]);
-        $c = $this->karya($user, ['title' => 'Privat C', 'image_path' => 'artworks/c.png', 'is_public' => false]);
-
-        // admin melihat karya galeri, bukan karya privat
-        $list = $this->admin()->getJson('/api/v1/admin/gallery')->assertOk()->assertJsonCount(2, 'data');
-        $this->assertSame($user->email, $list->json('data.0.creator.email'));
-        $this->admin()->getJson("/api/v1/admin/gallery/{$c->id}")->assertNotFound();
-        $this->admin()->postJson("/api/v1/admin/gallery/{$c->id}/hide")->assertNotFound();
-
-        // sembunyikan A: hilang dari galeri publik, tetap terlihat oleh admin
-        $this->admin()->postJson("/api/v1/admin/gallery/{$a->id}/hide")->assertOk()->assertJsonPath('data.is_hidden', true);
-
-        $publik = $this->getJson('/api/v1/gallery')->assertOk();
-        $this->assertSame(['Publik B'], array_column($publik->json('data'), 'title'));
-        $this->getJson("/api/v1/gallery/{$a->id}")->assertNotFound();
-
-        $this->admin()->getJson('/api/v1/admin/gallery?visibility=hidden')->assertJsonCount(1, 'data')->assertJsonPath('data.0.title', 'Publik A');
-        $this->admin()->getJson('/api/v1/admin/gallery?visibility=visible')->assertJsonCount(1, 'data')->assertJsonPath('data.0.title', 'Publik B');
-        $this->admin()->getJson('/api/v1/admin/gallery?q=demo')->assertJsonCount(2, 'data'); // cari lewat nama kreator
-
-        // tampilkan lagi
-        $this->admin()->postJson("/api/v1/admin/gallery/{$a->id}/unhide")->assertOk()->assertJsonPath('data.is_hidden', false);
-        $this->assertCount(2, $this->getJson('/api/v1/gallery')->json('data'));
-
-        // hapus: berkas dan data hilang
-        Storage::disk('public')->put('artworks/b.png', 'x');
-        $this->admin()->deleteJson("/api/v1/admin/gallery/{$b->id}")->assertNoContent();
-        $this->assertDatabaseMissing('artworks', ['id' => $b->id]);
-        Storage::disk('public')->assertMissing('artworks/b.png');
-    }
-
-    public function test_karya_disembunyikan_tetap_muncul_di_admin_walau_pemilik_menarik_publikasi(): void
-    {
-        $user = $this->demo();
-        $karya = $this->karya($user, ['image_path' => 'artworks/x.png', 'is_public' => true]);
-
-        $this->admin()->postJson("/api/v1/admin/gallery/{$karya->id}/hide")->assertOk();
-
-        // pemilik menarik publikasi: karya tetap disembunyikan dan tidak bisa dipublish ulang
-        $this->masuk($user)->postJson("/api/v1/artworks/{$karya->id}/unpublish")->assertOk();
-        $this->masuk($user)->postJson("/api/v1/artworks/{$karya->id}/publish")->assertForbidden();
-
-        $this->admin()->getJson("/api/v1/admin/gallery/{$karya->id}")->assertOk()->assertJsonPath('data.is_hidden', true);
-    }
 
     // ---------- Pengaturan website ----------
 

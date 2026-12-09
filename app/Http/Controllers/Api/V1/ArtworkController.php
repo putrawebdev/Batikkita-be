@@ -20,14 +20,11 @@ class ArtworkController extends Controller
     public function index(Request $request)
     {
         $request->validate([
-            'status' => ['nullable', 'in:draft,published'],
             'per_page' => ['nullable', 'integer', 'min:1', 'max:50'],
         ]);
 
         $artworks = $this->own($request)
             ->with('template:id,name')
-            ->when($request->input('status') === 'draft', fn ($q) => $q->where('is_public', false))
-            ->when($request->input('status') === 'published', fn ($q) => $q->where('is_public', true))
             ->latest('updated_at')
             ->paginate($request->integer('per_page', 12))
             ->withQueryString();
@@ -41,7 +38,7 @@ class ArtworkController extends Controller
 
         $artwork = new Artwork($data);
         $artwork->user_id = $request->user()->id;
-        $artwork->is_public = false; // privat sampai pemilik memilih publish
+        $artwork->is_public = false;
 
         if ($request->filled('image')) {
             $artwork->image_path = ImageStore::storePng($request->input('image'), 'artworks/' . $request->user()->id);
@@ -64,6 +61,7 @@ class ArtworkController extends Controller
         $artwork = $this->own($request)->findOrFail($id);
 
         $artwork->fill($request->safe()->only(['title', 'template_id', 'coloring_data']));
+        $artwork->is_public = false;
 
         if ($request->filled('image')) {
             $newPath = ImageStore::storePng($request->input('image'), 'artworks/' . $request->user()->id);
@@ -86,23 +84,4 @@ class ArtworkController extends Controller
         return response()->noContent();
     }
 
-    public function publish(Request $request, int $id)
-    {
-        $artwork = $this->own($request)->findOrFail($id);
-
-        abort_if($artwork->is_hidden, 403, 'Karya ini disembunyikan moderator dan tidak dapat dipublikasikan.');
-        abort_unless($artwork->image_path, 422, 'Simpan gambar karya terlebih dahulu sebelum dipublikasikan.');
-
-        $artwork->update(['is_public' => true]);
-
-        return new ArtworkResource($artwork->load('template:id,name'));
-    }
-
-    public function unpublish(Request $request, int $id)
-    {
-        $artwork = $this->own($request)->findOrFail($id);
-        $artwork->update(['is_public' => false]);
-
-        return new ArtworkResource($artwork->load('template:id,name'));
-    }
 }

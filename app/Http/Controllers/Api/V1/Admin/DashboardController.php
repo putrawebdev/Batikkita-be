@@ -59,7 +59,6 @@ class DashboardController extends Controller
                     'id' => $a->id,
                     'title' => $a->title,
                     'creator' => $a->user?->name,
-                    'is_public' => $a->is_public,
                     'created_at' => $a->created_at,
                 ]),
                 'content_updates' => $updates->sortByDesc('updated_at')->take(5)->values(),

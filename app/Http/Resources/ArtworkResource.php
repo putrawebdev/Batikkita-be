@@ -33,8 +33,6 @@ class ArtworkResource extends JsonResource
             // Khusus pemilik
             $this->mergeWhen($isOwner, fn () => [
                 'template_id' => $this->template_id,
-                'is_public' => $this->is_public,
-                'is_hidden' => $this->is_hidden,
             ]),
             $this->mergeWhen($isOwner && $isDetail, fn () => [
                 'coloring_data' => $this->coloring_data ?: new \stdClass(),

@@ -147,13 +147,23 @@ class UserApiTest extends TestCase
             'image' => $this->dataUrl(),
         ])->assertCreated();
 
-        $response->assertJsonPath('data.is_public', false)
-            ->assertJsonPath('data.title', 'Kawung Cokelat');
+        $response->assertJsonPath('data.title', 'Kawung Cokelat');
 
         $artwork = Artwork::find($response->json('data.id'));
         $this->assertSame($user->id, $artwork->user_id);
         Storage::disk('public')->assertExists($artwork->image_path);
         $this->assertSame('#A66A3F', $artwork->coloring_data['region-1']);
+    }
+
+    public function test_fitur_publikasi_dan_galeri_telah_dihapus(): void
+    {
+        $user = User::factory()->create();
+        $karya = $this->karya($user);
+
+        $this->masuk($user)->postJson("/api/v1/artworks/{$karya->id}/publish")->assertNotFound();
+        $this->masuk($user)->postJson("/api/v1/artworks/{$karya->id}/unpublish")->assertNotFound();
+        $this->getJson('/api/v1/gallery')->assertNotFound();
+        $this->getJson("/api/v1/gallery/{$karya->id}")->assertNotFound();
     }
 
     public function test_simpan_karya_tidak_valid_ditolak(): void
@@ -236,60 +246,6 @@ class UserApiTest extends TestCase
         Storage::disk('public')->assertMissing($path);
     }
 
-    // ---------- Publish & galeri ----------
-
-    public function test_publish_butuh_gambar_dan_tampil_di_galeri(): void
-    {
-        $user = User::factory()->create(['name' => 'Siti Pembatik']);
-
-        $tanpaGambar = $this->karya($user);
-        $this->masuk($user)->postJson("/api/v1/artworks/{$tanpaGambar->id}/publish")->assertStatus(422);
-
-        $id = $this->masuk($user)->postJson('/api/v1/artworks', [
-            'title' => 'Parang Biru', 'image' => $this->dataUrl(),
-        ])->json('data.id');
-
-        $this->masuk($user)->postJson("/api/v1/artworks/{$id}/publish")->assertOk()->assertJsonPath('data.is_public', true);
-
-        $galeri = $this->getJson('/api/v1/gallery')->assertOk();
-        // (catatan: request ini dijalankan sebagai user yang sama karena actingAs; yang diuji adalah isi publiknya)
-        $this->assertContains('Parang Biru', array_column($galeri->json('data'), 'title'));
-
-        $this->masuk($user)->postJson("/api/v1/artworks/{$id}/unpublish")->assertOk()->assertJsonPath('data.is_public', false);
-        $this->assertNotContains('Parang Biru', array_column($this->getJson('/api/v1/gallery')->json('data'), 'title'));
-    }
-
-    public function test_karya_disembunyikan_moderator_tidak_bisa_dipublish(): void
-    {
-        $user = User::factory()->create();
-        $karya = $this->karya($user, ['image_path' => 'artworks/x.png']);
-        $karya->forceFill(['is_hidden' => true])->save();
-
-        $this->masuk($user)->postJson("/api/v1/artworks/{$karya->id}/publish")->assertForbidden();
-    }
-
-    public function test_galeri_publik_hanya_karya_publik_dan_tidak_membocorkan_data(): void
-    {
-        $user = User::factory()->create(['name' => 'Budi Kreatif', 'email' => 'rahasia@test.com']);
-
-        $publik = $this->karya($user, ['title' => 'Truntum Emas', 'image_path' => 'artworks/a.png', 'is_public' => true]);
-        $this->karya($user, ['title' => 'Draf Privat', 'image_path' => 'artworks/b.png', 'is_public' => false]);
-        $this->karya($user, ['title' => 'Disembunyikan', 'image_path' => 'artworks/c.png', 'is_public' => true])
-            ->forceFill(['is_hidden' => true])->save();
-
-        $response = $this->getJson('/api/v1/gallery')->assertOk()->assertJsonCount(1, 'data');
-
-        $this->assertStringNotContainsString('rahasia@test.com', $response->getContent());
-        $this->assertStringNotContainsString('coloring_data', $response->getContent());
-        $response->assertJsonPath('data.0.creator.name', 'Budi Kreatif');
-
-        $this->getJson('/api/v1/gallery?q=truntum')->assertJsonCount(1, 'data');
-        $this->getJson('/api/v1/gallery?q=budi')->assertJsonCount(1, 'data');
-        $this->getJson('/api/v1/gallery?q=tidakada')->assertJsonCount(0, 'data');
-
-        $this->getJson("/api/v1/gallery/{$publik->id}")->assertOk()->assertJsonPath('data.title', 'Truntum Emas');
-        $this->getJson('/api/v1/gallery/' . Artwork::where('title', 'Draf Privat')->value('id'))->assertNotFound();
-    }
 
     // ---------- Riwayat quiz ----------
 

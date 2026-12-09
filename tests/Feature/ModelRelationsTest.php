@@ -87,14 +87,9 @@ class ModelRelationsTest extends TestCase
         $this->assertTrue($attempt->answers->first()->selectedOption->is_correct);
     }
 
-    public function test_artwork_galeri_hanya_yang_publik_dan_tidak_disembunyikan(): void
+    public function test_artwork_model_dapat_dibuat_sebagai_karya_privat(): void
     {
         $tpl = ColoringTemplate::create(['name' => 'T', 'svg_path' => 't.svg']);
         Artwork::create(['template_id' => $tpl->id, 'title' => 'Privat', 'coloring_data' => ['region-1' => '#fff']]);
-        Artwork::create(['template_id' => $tpl->id, 'title' => 'Publik', 'is_public' => true]);
-        $hidden = Artwork::create(['template_id' => $tpl->id, 'title' => 'Disembunyikan', 'is_public' => true]);
-        $hidden->forceFill(['is_hidden' => true])->save();
-
-        $this->assertSame(['Publik'], Artwork::gallery()->pluck('title')->all());
     }
 }
