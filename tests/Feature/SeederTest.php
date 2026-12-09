@@ -42,6 +42,20 @@ class SeederTest extends TestCase
         $this->assertSame(2, User::count());
     }
 
+    public function test_motif_seeder_tidak_mengganti_foto_utama_yang_sudah_diunggah(): void
+    {
+        $motif = Motif::where('slug', 'batik-kawung')->firstOrFail();
+        $motif->images()->where('is_primary', true)->firstOrFail()
+            ->update(['image_path' => 'motifs/uploaded-kawung.jpg']);
+
+        $this->seed(MotifSeeder::class);
+
+        $this->assertSame(
+            'motifs/uploaded-kawung.jpg',
+            $motif->fresh()->primaryImage->image_path
+        );
+    }
+
     public function test_setiap_soal_punya_tepat_satu_jawaban_benar(): void
     {
         foreach (Quiz::with('questions.options')->get() as $quiz) {

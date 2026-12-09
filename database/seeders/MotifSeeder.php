@@ -99,8 +99,8 @@ class MotifSeeder extends Seeder
                 'status' => 'published',
             ]);
 
-            // Foto belum ada: letakkan file di storage/app/public/motifs/{slug}.jpg
-            $motif->images()->updateOrCreate(
+            // Foto bawaan hanya dibuat jika belum ada foto utama, agar seeding tidak menimpa upload admin.
+            $motif->images()->firstOrCreate(
                 ['is_primary' => true],
                 ['image_path' => "motifs/{$slug}.jpg", 'order' => 1]
             );
