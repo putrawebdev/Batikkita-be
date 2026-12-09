@@ -40,6 +40,13 @@ Persyaratan: PHP 8.2 atau lebih baru, Composer, dan ekstensi PHP `pdo_sqlite` (a
    Backend tersedia di `http://localhost:8000`. Jalankan frontend di `http://localhost:5173`;
    konfigurasi Vite meneruskan permintaan API, Sanctum, dan storage ke backend lokal.
 
+### Persistent uploads di Wasmer
+
+Mount persistent volume Wasmer ke `/app/storage/app/public`, lalu set environment variable
+`PUBLIC_STORAGE_ROOT` ke path yang sama. Setelah deploy, jalankan
+`php artisan storage:link --force` agar URL `/storage/...` menunjuk ke volume. Jangan mengganti
+atau menghapus volume setelah file diunggah.
+
 Seeder membuat akun demo lokal. Kredensialnya ada di `database/seeders/DatabaseSeeder.php`;
 jangan gunakan akun seeder atau jalankan seeder demo pada database produksi.
 
