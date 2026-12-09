@@ -39,6 +39,16 @@ class PublicApiTest extends TestCase
             ->assertJsonPath('meta.last_page', 3);
     }
 
+    public function test_daftar_motif_menggunakan_gambar_pertama_jika_tidak_ada_gambar_utama(): void
+    {
+        $motif = Motif::where('slug', 'batik-lasem')->firstOrFail();
+        $motif->images()->update(['is_primary' => false]);
+
+        $this->getJson('/api/v1/motifs?featured=1')
+            ->assertOk()
+            ->assertJsonPath('data.1.image', asset('storage/motifs/batik-lasem.jpg'));
+    }
+
     public function test_pencarian_filter_dan_urutan_motif(): void
     {
         $this->getJson('/api/v1/motifs?q=kawung')

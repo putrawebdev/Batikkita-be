@@ -22,7 +22,7 @@ class Motif extends Model
     public function getRouteKeyName(): string { return 'slug'; }
 
     public function images() { return $this->hasMany(MotifImage::class)->orderBy('order'); }
-    public function primaryImage() { return $this->hasOne(MotifImage::class)->where('is_primary', true); }
+    public function primaryImage() { return $this->hasOne(MotifImage::class)->orderByDesc('is_primary')->orderBy('order'); }
     public function coloringTemplates() { return $this->hasMany(ColoringTemplate::class); }
     public function learningMaterials() { return $this->belongsToMany(LearningMaterial::class, 'learning_material_motif'); }
 }

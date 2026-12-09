@@ -44,6 +44,18 @@ class ModelRelationsTest extends TestCase
         $this->assertSame(1, Motif::published()->count());
     }
 
+    public function test_gambar_kartu_memakai_gambar_pertama_jika_belum_ada_gambar_utama(): void
+    {
+        $motif = $this->motif();
+        $first = $motif->images()->create(['image_path' => 'first.jpg', 'is_primary' => false, 'order' => 1]);
+        $second = $motif->images()->create(['image_path' => 'second.jpg', 'is_primary' => false, 'order' => 2]);
+
+        $this->assertSame($first->id, $motif->fresh()->primaryImage->id);
+
+        $second->update(['is_primary' => true]);
+        $this->assertSame($second->id, $motif->fresh()->primaryImage->id);
+    }
+
     public function test_materi_berelasi_dengan_kategori_dan_motif(): void
     {
         $cat = LearningCategory::create(['name' => 'Sejarah Batik', 'slug' => 'sejarah-batik']);
