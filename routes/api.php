@@ -22,9 +22,21 @@ use App\Http\Controllers\Api\V1\QuizController;
 use App\Http\Controllers\Api\V1\QuizHistoryController;
 use App\Http\Controllers\Api\V1\TutorialController;
 use App\Http\Middleware\EnsureUserIsActive;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Storage;
 
 Route::prefix('v1')->group(function () {
+    Route::get('/media', function (Request $request) {
+        $path = $request->query('path');
+        abort_unless(is_string($path) && $path !== '', 404);
+
+        $disk = Storage::disk('public');
+        abort_unless($disk->exists($path), 404);
+
+        return $disk->response($path);
+    });
+
     // --- Auth ---
     Route::post('/register', [AuthController::class, 'register']);
     Route::post('/login', [AuthController::class, 'login'])->middleware('throttle:5,1');
